@@ -4,7 +4,7 @@
 ## 2. Mail Retention (EDA) -> task2.ipynb
 ## 3. Data App
 Для коректної роботи необхідно:
-* У файлі task3\.env замінити YOUR_GEMINI_KEY на Ваш унікальний API-ключа з [Google AI Studio]([URL](https://aistudio.google.com/ )
+* У файлі task3\\.env замінити YOUR_GEMINI_KEY на Ваш унікальний API-ключа з [Google AI Studio]([URL](https://aistudio.google.com/ )
 * Виконати наступні команди з папки appflame:
   ```
   pip install -r task3\requirements.txt
